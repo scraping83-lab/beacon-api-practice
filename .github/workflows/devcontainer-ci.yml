@@ -25,6 +25,6 @@ jobs:
       - name: Build the dev container, run the tests inside it, publish the image
         uses: devcontainers/ci@v0.3
         with:
-          imageName: ghcr.io/scraping83-lab/beacon-api-devcontainer
+          imageName: ghcr.io/scraping83-lab/beacon-api-dev
           push: filter
           runCmd: npm test
