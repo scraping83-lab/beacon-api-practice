@@ -1,6 +1,6 @@
 {
   "name": "beacon-api",
-  "build": { "dockerfile": "Dockerfile" },
+  "image": "ghcr.io/scraping83-lab/beacon-api-devcontainer:latest",
   "remoteUser": "node",
   "postCreateCommand": "npm install",
   "customizations": {
